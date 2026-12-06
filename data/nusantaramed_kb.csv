@@ -1,0 +1,5 @@
+doc_id,chunk_id,department,is_active,text
+MED-001,MED-001#C1,Medis,True,Pasien IGD dengan kategori Triase Merah (Gawat Darurat) harus mendapatkan penanganan dokter maksimal 0 menit sejak kedatangan.
+MED-OLD,MED-OLD#C1,Medis,False,Pasien IGD Triase Merah ditangani maksimal 5 menit setelah pendaftaran administrasi selesai.
+HR-001,HR-001#C1,HR,True,Perawat shift malam berhak mendapatkan ekstra uang makan sebesar Rp 50.000 per kehadiran.
+IT-001,IT-001#C1,IT,True,"Jika sistem rekam medis EMR down, dokter wajib menggunakan form RM-Manual berwarna biru."
